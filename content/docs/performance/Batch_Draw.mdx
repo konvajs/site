@@ -26,8 +26,9 @@ happened.
 
 You will still see `layer.draw()` in older tutorials, in answers written before
 2021, and in code that AI assistants generate, because that is what the corpus
-is full of. It is harmless, just unnecessary. Deleting those calls will not
-change what you see on screen.
+is full of. It is harmless, just unnecessary: since Konva 10.12, a `draw()` also
+replaces the redraw Konva had scheduled, so it does not cost a second one.
+Deleting those calls will not change what you see on screen.
 
 ## When you do still need a manual redraw
 

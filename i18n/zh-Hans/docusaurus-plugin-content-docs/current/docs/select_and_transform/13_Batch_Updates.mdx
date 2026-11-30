@@ -24,8 +24,9 @@ try {
 - 属性和 change 事件保持同步。`widthChange` 监听器能看到新的宽度。
 - Transformer 自身的 `x()`、`y()`、`width()`、`height()` 和 `getClientRect()` 在读取时计算，因此总是最新的。
 - Transformer 的锚点会在批次结束时布局，或者在有东西绘制或测量它们时提前布局。需要锚点的 change 监听器可以调用 `transformer.update()`。
+- 自 10.12.0 起，舞台尺寸变化（通过 `stage.size()` 或 `stage.width()`）会在批次结束时调整图层画布的大小。
 
-有些调用会自行开启批次，因此一次调用只触发一次 Transformer 更新：`setAttrs()`、`position()`、`destroyChildren()`、`removeChildren()`，以及每一帧 `Konva.Animation`，也就是每一步 `Konva.Tween`。显式的 `transformer.update()` 和 `forceUpdate()` 仍然是同步的。
+有些调用会自行开启批次，因此一次调用只触发一次 Transformer 更新：`setAttrs()`、`position()`、`size()`（自 10.12.0 起）、`destroyChildren()`、`removeChildren()`，以及每一帧 `Konva.Animation`，也就是每一步 `Konva.Tween`。显式的 `transformer.update()` 和 `forceUpdate()` 仍然是同步的。
 
 批次可以嵌套。请始终在 `finally` 块中调用返回的函数，并且不要让批次跨越 `await` 或动画帧保持打开。
 
