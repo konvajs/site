@@ -654,7 +654,7 @@
     "description": "The title of the tag list page"
   },
   "homepage.showcase.knovum": {
-    "message": "本地优先的桌面 AI 工作区，基于无限 2D 画布"
+    "message": "以本地数据为核心的 AI 知识工作空间，把零散资料连成知识，再转化为内容与作品"
   },
   "homepage.showcase.wavegrain": {
     "message": "为品牌制作 TikTok 幻灯片和 Instagram 轮播图，在 react-konva Canvas 上编辑"
