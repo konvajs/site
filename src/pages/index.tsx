@@ -229,7 +229,7 @@ export const konvaUsers = [
   },
   {
     name: "Knovum",
-    description: <Translate id="homepage.showcase.knovum">A local-first AI knowledge workspace — connect what you know, create what's next</Translate>,
+    description: <Translate id="homepage.showcase.knovum">Local-first notes, PDFs and recordings on one Konva canvas, with answers citing the page or timestamp</Translate>,
     image: "/assets/users/knovum.jpg",
     url: "https://github.com/madebyzan/knovum",
     small: true,
