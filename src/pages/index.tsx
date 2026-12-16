@@ -241,6 +241,13 @@ export const konvaUsers = [
     url: "https://wavegrain.com/",
     small: true,
   },
+  {
+    name: "Garden Planner",
+    description: <Translate id="homepage.showcase.gardenplanner">A free vegetable garden planner: drag plants onto a react-konva grid and see companion planting hints</Translate>,
+    image: "/assets/users/gardenplanner.jpg",
+    url: "https://gardenplanner.me/",
+    small: true,
+  },
 ];
 
 function AnimatedSubtitle() {
