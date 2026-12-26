@@ -252,6 +252,14 @@ function collect(contentRoot) {
   return pages;
 }
 
+/** llms.txt links the .md twins, but pages are keyed by their HTML route. */
+function routeForLink(link, pages) {
+  if (!link.endsWith('.md')) return link;
+  const base = link.slice(0, -'.md'.length);
+  const candidates = [`${base}.html`, base.replace(/\/index$/, '')];
+  return candidates.find((route) => pages.has(route)) || link;
+}
+
 /* -------------------------------------------------- 1. Chinese llms.txt */
 
 function buildChineseIndex(enIndex, zhPages, runtimePages = new Map()) {
@@ -271,7 +279,7 @@ function buildChineseIndex(enIndex, zhPages, runtimePages = new Map()) {
     if (!link) { lines.push(line); continue; }
 
     const [, label, , route] = link;
-    const page = zhPages.get(route);
+    const page = zhPages.get(routeForLink(route, zhPages));
     const runtimePage = runtimePages.get(route);
 
     if (!page) {
@@ -382,7 +390,7 @@ function writeFullIndex(pages, buildRoot, label, fileName = 'llms-full.txt', exc
 
   const ordered = [];
   for (const match of index.matchAll(/\]\(https:\/\/konvajs\.org\/(?:zh-Hans\/)?([^)#?]+)\)/g)) {
-    const route = match[1].replace(/\/$/, '');
+    const route = routeForLink(match[1].replace(/\/$/, ''), pages);
     if (pages.has(route) && !exclude(route) && !ordered.includes(route)) ordered.push(route);
   }
   for (const route of [...pages.keys()].sort()) {
