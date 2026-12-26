@@ -499,6 +499,20 @@ function main() {
         description: zhCode['demos.description']?.message ?? '',
       },
     ],
+    [
+      'llms-full.txt',
+      {
+        title: '所有页面（单个文件）',
+        description: '同一索引及所有文档页面的完整内容，适合通过单个文件读取文档的工具',
+      },
+    ],
+    [
+      'llms-small.txt',
+      {
+        title: '所有页面（不含示例）',
+        description: '不包含沙盒示例的精简版本，便于放入单个模型的上下文',
+      },
+    ],
   ]);
   const { text, translated, passedThrough } = buildChineseIndex(
     enIndex,

@@ -52,11 +52,11 @@ Konva is maintained by the team behind [Polotno](https://polotno.com/?utm_source
 
 ## Tutorials
 
-- [Shapes](https://konvajs.org/docs/shapes/Rect.md): Drawing rectangles, circles, lines, text, images, paths, and more
+- [Shapes](https://konvajs.org/docs/shapes/Rect.md): Drawing rectangles. Every other shape has its own page in the same folder, such as `Circle.md`, `Line.md`, `Text.md`, `Image.md`, and `Path.md`
 - [Events](https://konvajs.org/docs/events/Binding_Events.md): Click, hover, touch, keyboard, and custom events
 - [Drag and Drop](https://konvajs.org/docs/drag_and_drop/Drag_and_Drop.md): Built-in drag-and-drop system
 - [Animations](https://konvajs.org/docs/animations/Create_an_Animation.md): Frame-based animations and tweens
-- [Filters](https://konvajs.org/docs/filters/Blur.md): Image processing filters
+- [Filters](https://konvajs.org/docs/filters/Blur.md): Blurring an image. Every other filter has its own page in the same folder, such as `Brighten.md`, `Contrast.md`, `Grayscale.md`, and `Custom_Filter.md`
 - [Performance](https://konvajs.org/docs/performance/All_Performance_Tips.md): Optimization tips for large applications
 - [Serialization](https://konvajs.org/docs/data_and_serialization/Serialize_a_Stage.md): Save and load canvas state
 - [Select and Transform](https://konvajs.org/docs/select_and_transform/Basic_demo.md): Resize, rotate, and transform shapes interactively
@@ -65,6 +65,8 @@ Konva is maintained by the team behind [Polotno](https://polotno.com/?utm_source
 
 ## Optional
 
+- [All pages in one file](https://konvajs.org/llms-full.txt): This index and the full text of every docs page. Very large, so use it to search across topics or to find a page not listed here
+- [All pages without the demos](https://konvajs.org/llms-small.txt): The same without the sandbox demos
 - [AI Tools](https://konvajs.org/docs/ai_tools.md): MCP integration for Cursor, Claude, Windsurf
 - [Support](https://konvajs.org/docs/support.md): Stack Overflow, Discord, GitHub Issues
 - [GitHub Repository](https://github.com/konvajs/konva): Source code, issues, changelog
