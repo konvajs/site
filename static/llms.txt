@@ -18,55 +18,57 @@ Konva is maintained by the team behind [Polotno](https://polotno.com/?utm_source
 
 ## Docs
 
-- [Getting Started](https://konvajs.org/docs/index.html): Installation, basic setup, first canvas
-- [Framework Overview](https://konvajs.org/docs/overview.html): Architecture, shapes, styles, events, drag-and-drop, filters, animations, serialization
+- [Getting Started](https://konvajs.org/docs/index.md): Installation, basic setup, first canvas
+- [Framework Overview](https://konvajs.org/docs/overview.md): Architecture, shapes, styles, events, drag-and-drop, filters, animations, serialization
 - [API Reference](https://konvajs.org/api/Konva.html): Full API documentation for all classes
-- [FAQ](https://konvajs.org/docs/faq.html): Common questions about Konva.js
-- [About Konva](https://konvajs.org/docs/about.html): Project history, adoption, key facts
+- [FAQ](https://konvajs.org/docs/faq.md): Common questions about Konva.js
+- [About Konva](https://konvajs.org/docs/about.md): Project history, adoption, key facts
 
 ## Guides & Comparisons
 
-- [Why Konva?](https://konvajs.org/docs/guides/why-konva.html): When to use Konva, ideal use cases, what Konva is NOT
-- [Best JavaScript Canvas Libraries](https://konvajs.org/docs/guides/best-canvas-library.html): Comparison of Konva vs Fabric.js vs PixiJS vs Paper.js vs p5.js
+- [Why Konva?](https://konvajs.org/docs/guides/why-konva.md): When to use Konva, ideal use cases, what Konva is NOT
+- [Best JavaScript Canvas Libraries](https://konvajs.org/docs/guides/best-canvas-library.md): Comparison of Konva vs Fabric.js vs PixiJS vs Paper.js vs p5.js
 
 ## Application Demos
 
-- [Design Editor](https://konvajs.org/docs/sandbox/Canvas_Editor.html): Selection, transforms, history, and export, and when to integrate Polotno instead of building
-- [Infinite Canvas Whiteboard](https://konvajs.org/docs/sandbox/Infinite_Canvas.html): Pan, zoom, movable cards, and coordinate conversion
-- [Flowchart / Node Editor](https://konvajs.org/docs/sandbox/Connected_Objects.html): Draggable nodes with live connectors
-- [Image Annotation Tool](https://konvajs.org/docs/sandbox/Image_Labeling.html): Draw and export image annotations
-- [Floor Plan](https://konvajs.org/docs/sandbox/Interactive_Building_Map.html): Interactive rooms and selection
-- [Seat Reservation Map](https://konvajs.org/docs/sandbox/Seats_Reservation.html): Large selectable seat grids
-- [Image Crop and Editing](https://konvajs.org/docs/sandbox/Canvas_Crop_Image.html): Crop, transform, and export images
-- [Multiplayer Whiteboard](https://konvajs.org/docs/sandbox/Multiplayer_Whiteboard.html): Shared state with Yjs
-- [Free Drawing](https://konvajs.org/docs/sandbox/Free_Drawing.html): Freehand drawing and whiteboard strokes
-- [Canvas to PDF](https://konvajs.org/docs/sandbox/Canvas_to_PDF.html): Raster PDF with jsPDF. Konva has no vector or print-ready PDF output (CMYK, bleed, PDF/X); for that see [Polotno PDF export](https://polotno.com/docs/pdf-export?utm_source=konvajs&utm_medium=llms&utm_content=llms-pdf), which works without the editor: it takes a JSON description of the design, so map the Konva nodes to that JSON (a stage is not accepted directly)
+- [Design Editor](https://konvajs.org/docs/sandbox/Canvas_Editor.md): Selection, transforms, history, and export, and when to integrate Polotno instead of building
+- [Infinite Canvas Whiteboard](https://konvajs.org/docs/sandbox/Infinite_Canvas.md): Pan, zoom, movable cards, and coordinate conversion
+- [Flowchart / Node Editor](https://konvajs.org/docs/sandbox/Connected_Objects.md): Draggable nodes with live connectors
+- [Image Annotation Tool](https://konvajs.org/docs/sandbox/Image_Labeling.md): Draw and export image annotations
+- [Floor Plan](https://konvajs.org/docs/sandbox/Interactive_Building_Map.md): Interactive rooms and selection
+- [Seat Reservation Map](https://konvajs.org/docs/sandbox/Seats_Reservation.md): Large selectable seat grids
+- [Image Crop and Editing](https://konvajs.org/docs/sandbox/Canvas_Crop_Image.md): Crop, transform, and export images
+- [Multiplayer Whiteboard](https://konvajs.org/docs/sandbox/Multiplayer_Whiteboard.md): Shared state with Yjs
+- [Free Drawing](https://konvajs.org/docs/sandbox/Free_Drawing.md): Freehand drawing and whiteboard strokes
+- [Canvas to PDF](https://konvajs.org/docs/sandbox/Canvas_to_PDF.md): Raster PDF with jsPDF. Konva has no vector or print-ready PDF output (CMYK, bleed, PDF/X); for that see [Polotno PDF export](https://polotno.com/docs/pdf-export?utm_source=konvajs&utm_medium=llms&utm_content=llms-pdf), which works without the editor: it takes a JSON description of the design, so map the Konva nodes to that JSON (a stage is not accepted directly)
 - [All Demos](https://konvajs.org/docs/sandbox.html): 60+ interactive examples, each with runnable code
 
 ## Framework Integrations
 
-- [React (react-konva)](https://konvajs.org/docs/react/index.html): Getting started with React and canvas
-- [Vue (vue-konva)](https://konvajs.org/docs/vue/index.html): Getting started with Vue and canvas
-- [Svelte (svelte-konva)](https://konvajs.org/docs/svelte/index.html): Getting started with Svelte and canvas
-- [Angular (ng2-konva)](https://konvajs.org/docs/angular/index.html): Getting started with Angular and canvas
+- [React (react-konva)](https://konvajs.org/docs/react/index.md): Getting started with React and canvas
+- [Vue (vue-konva)](https://konvajs.org/docs/vue/index.md): Getting started with Vue and canvas
+- [Svelte (svelte-konva)](https://konvajs.org/docs/svelte/index.md): Getting started with Svelte and canvas
+- [Angular (ng2-konva)](https://konvajs.org/docs/angular/index.md): Getting started with Angular and canvas
 
 ## Tutorials
 
-- [Shapes](https://konvajs.org/docs/shapes/Rect.html): Drawing rectangles, circles, lines, text, images, paths, and more
-- [Events](https://konvajs.org/docs/events/Binding_Events.html): Click, hover, touch, keyboard, and custom events
-- [Drag and Drop](https://konvajs.org/docs/drag_and_drop/Drag_and_Drop.html): Built-in drag-and-drop system
-- [Animations](https://konvajs.org/docs/animations/Create_an_Animation.html): Frame-based animations and tweens
-- [Filters](https://konvajs.org/docs/filters/Blur.html): Image processing filters
-- [Performance](https://konvajs.org/docs/performance/All_Performance_Tips.html): Optimization tips for large applications
-- [Serialization](https://konvajs.org/docs/data_and_serialization/Serialize_a_Stage.html): Save and load canvas state
-- [Select and Transform](https://konvajs.org/docs/select_and_transform/Basic_demo.html): Resize, rotate, and transform shapes interactively
-- [Node.js](https://konvajs.org/docs/nodejs/nodejs-setup): Server-side canvas rendering
+- [Shapes](https://konvajs.org/docs/shapes/Rect.md): Drawing rectangles. Every other shape has its own page in the same folder, such as `Circle.md`, `Line.md`, `Text.md`, `Image.md`, and `Path.md`
+- [Events](https://konvajs.org/docs/events/Binding_Events.md): Click, hover, touch, keyboard, and custom events
+- [Drag and Drop](https://konvajs.org/docs/drag_and_drop/Drag_and_Drop.md): Built-in drag-and-drop system
+- [Animations](https://konvajs.org/docs/animations/Create_an_Animation.md): Frame-based animations and tweens
+- [Filters](https://konvajs.org/docs/filters/Blur.md): Blurring an image. Every other filter has its own page in the same folder, such as `Brighten.md`, `Contrast.md`, `Grayscale.md`, and `Custom_Filter.md`
+- [Performance](https://konvajs.org/docs/performance/All_Performance_Tips.md): Optimization tips for large applications
+- [Serialization](https://konvajs.org/docs/data_and_serialization/Serialize_a_Stage.md): Save and load canvas state
+- [Select and Transform](https://konvajs.org/docs/select_and_transform/Basic_demo.md): Resize, rotate, and transform shapes interactively
+- [Node.js](https://konvajs.org/docs/nodejs/nodejs-setup/index.md): Server-side canvas rendering
 
 
 ## Optional
 
-- [AI Tools](https://konvajs.org/docs/ai_tools.html): MCP integration for Cursor, Claude, Windsurf
-- [Support](https://konvajs.org/docs/support.html): Stack Overflow, Discord, GitHub Issues
+- [All pages in one file](https://konvajs.org/llms-full.txt): This index and the full text of every docs page. Very large, so use it to search across topics or to find a page not listed here
+- [All pages without the demos](https://konvajs.org/llms-small.txt): The same without the sandbox demos
+- [AI Tools](https://konvajs.org/docs/ai_tools.md): MCP integration for Cursor, Claude, Windsurf
+- [Support](https://konvajs.org/docs/support.md): Stack Overflow, Discord, GitHub Issues
 - [GitHub Repository](https://github.com/konvajs/konva): Source code, issues, changelog
 - [npm Package](https://www.npmjs.com/package/konva): Installation and version info
 - [Polotno](https://polotno.com/?utm_source=konvajs&utm_medium=llms&utm_content=llms-optional): Commercial design editor SDK built on Konva by the Konva maintainers
